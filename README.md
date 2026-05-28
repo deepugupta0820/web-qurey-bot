@@ -30,6 +30,7 @@ An AI-powered News Research Tool built with **Streamlit**, **LangChain**, **FAIS
 - HuggingFace Embeddings
 - Groq API
 - Llama 3.3 70B Versatile
+- PromptTemplate
 - Sentence Transformers
 
 ---
